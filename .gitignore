@@ -1,0 +1,18 @@
+# Local source decks, generated deliverables, and analysis artifacts
+支付业务介绍/
+releases/
+personal-ppt-style/work/
+personal-ppt-style/assets/examples/
+personal-ppt-style/assets/screenshots/
+personal-ppt-style/assets/diagrams/
+
+# Generated inspection and runtime files
+*.inspect.ndjson
+*.tmp
+.cache/
+__pycache__/
+*.pyc
+
+# Local Codex configuration
+.agents/
+.codex/

@@ -1,0 +1,16 @@
+Icon source notes.
+
+Record external icon set name, license, URL, retrieval date, and any conversion steps here.
+
+Default sourcing order for future icons:
+
+1. Lucide - https://lucide.dev / https://github.com/lucide-icons/lucide
+   License: ISC. Use for clean line icons and most concept/step cards.
+2. Tabler Icons - https://tabler.io/icons / https://github.com/tabler/tabler-icons
+   License: MIT. Use when Lucide lacks a specific business, finance, or system concept.
+3. Remix Icon - https://remixicon.com / https://github.com/Remix-Design/RemixIcon
+   License: Apache-2.0. Use when a slightly heavier UI/business icon reads better.
+
+For each saved icon, add a line with:
+
+<filename> | <source library> | <source icon name/url> | <license> | <retrieval date> | <modifications>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal PPT Style"
+  short_description: "Create PowerPoint decks in your personal presentation style."
+  default_prompt: "Use $personal-ppt-style to create a concise presentation from my outline in my preferred style."
