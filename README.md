@@ -18,10 +18,24 @@ Not tracked:
 
 Use this repository as the only source of truth. Each computer should use a clone of the same repository, then make the skill available from that clone under its Codex skills directory.
 
+### Install On Another Windows Computer
+
+Clone the repository outside the Codex skills directory, then create a directory junction that points Codex to the tracked skill folder:
+
+```powershell
+$repo = "$env:USERPROFILE\Documents\personal-ppt-skill"
+git clone https://github.com/guitar305/personal-ppt-skill.git $repo
+New-Item -ItemType Junction `
+  -Path "$env:USERPROFILE\.codex\skills\personal-ppt-style" `
+  -Target "$repo\personal-ppt-style"
+```
+
+If that skill path already exists, retain or remove the old local copy before creating the junction. Start a new Codex task or refresh Codex after installation.
+
 Before using the skill on either computer:
 
 ```powershell
-git pull --ff-only
+git -C "$env:USERPROFILE\Documents\personal-ppt-skill" pull --ff-only
 ```
 
 When a feedback-driven change is accepted:
