@@ -39,6 +39,14 @@ Use this profile as the default unless the user gives a stronger style direction
 - Typical title sizes can sit around 32-40 pt for content slides, with larger cover titles.
 - Typical body text can sit around 14-18 pt when the page is information-heavy, but shorten text before shrinking further.
 
+## Fixed Cover And Closing
+
+- When a user names a demo or reference deck, copy any requested cover or closing slide from that deck instead of reconstructing it from a similar red-and-white style.
+- Preserve the original background split, logo, placement, margins, and visual hierarchy of copied fixed pages. Do not add substitute decoration or a recap page.
+- Keep a replacement cover title on one line by default. Do not insert manual line breaks merely to fit it.
+- Fit a long title by using the inherited title area first, then by widening within the source layout and reducing the font size modestly. If it still cannot remain readable on one line, ask the user to approve a shorter title or an intentional multi-line treatment.
+- Use a multi-line cover title only when the source cover itself is multi-line or the user explicitly requests it.
+
 ## Color
 
 - Prefer neutral foundations such as white, charcoal, deep navy, and light gray.
@@ -61,6 +69,7 @@ Use this profile as the default unless the user gives a stronger style direction
 - Prefer simple system diagrams, process flows, matrices, timelines, and comparison tables.
 - Prefer real product screenshots, system screenshots, architecture diagrams, and workflow visuals over abstract illustration.
 - For large-image presentation pages, use one strong full-bleed or large-crop image with very little text, not a decorative background behind dense copy.
+- For process, state, swimlane, sequence, and architecture diagrams, use deterministic editable shapes or diagram rendering. Do not use image generation to draw text-heavy operational logic.
 
 ## Do Not Use
 

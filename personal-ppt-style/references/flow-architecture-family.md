@@ -12,6 +12,8 @@ The selected examples F05, F06, F07, F08, F11, and F12 are evidence of preferred
 - Use red for the current focus, exception, risk, or key action.
 - Use blue/green/orange sparingly when colors encode swimlanes, roles, systems, or states.
 - Avoid crowded labels, crossing connectors, excessive shadows, and rainbow palettes.
+- Draw connectors behind nodes. Never let a connector pass through a node, label, legend, or explanatory sentence.
+- Use orthogonal horizontal/vertical connectors for ordinary process and state diagrams. Use diagonal connectors only when the topology genuinely requires them and no clear orthogonal route exists.
 
 ## Source Evidence
 
@@ -98,6 +100,7 @@ Use for cross-party or cross-system workflows.
 Structure:
 
 - Columns or rows represent roles, systems, departments, or phases.
+- Put role or phase names in a dedicated narrow label lane on the far left or top. Do not place long stage labels inside the working area of a swimlane.
 - Steps sit inside the responsible lane.
 - Connectors show handoff direction.
 - Keep step labels short; move detail to notes or speaker talk track.
@@ -110,10 +113,11 @@ Use for order status, transaction status, approval state, exception handling, an
 
 Structure:
 
-- Primary success path is visually dominant.
-- Exception and failure states branch downward or to the side.
-- Use colors consistently for main path, success, failure, pending, and exception.
-- Include a small legend when color encodes status type.
+- Put the primary success path in one uninterrupted horizontal row, with evenly sized nodes and one arrow direction.
+- Put exception and failure states in a separate lower branch band with sufficient vertical clearance from the main path. Give the band its own short label outside the connector route.
+- Keep exception labels off the connector route. Never place a sentence or a callout across an arrow, even when it is brought to the foreground.
+- Use visibly different connector treatments: red for the primary path, blue or dark gray for confirmation/return, and orange for exception/branch. Include a compact legend whenever more than one connector type appears.
+- Route every branch with right-angle connectors and clear arrowheads. Do not cross a node or another connector; split the slide when this cannot be achieved cleanly.
 
 Reference: F08.
 

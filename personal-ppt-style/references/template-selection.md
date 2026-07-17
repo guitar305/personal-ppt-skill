@@ -33,6 +33,10 @@ Use this file to record the user's page-by-page choices while building the perso
 - Cover: `assets/examples/好买零售交易系统简介.pptx`, slide 1. Fixed as the first slide of the personal template.
 - Closing: `assets/examples/好买零售交易系统简介.pptx`, slide 10. Fixed as the last slide of the personal template.
 
+## Reference Override
+
+- When the user explicitly names another demo or reference deck, that named deck overrides this catalog for the requested cover, closing, or named page. Copy the selected slide itself and preserve its visual chrome; do not recreate it as an approximation.
+
 ## Candidate Notes
 
 - Agenda candidates generated in `work/agenda-variants/agenda-variants.pptx`.

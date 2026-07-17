@@ -23,7 +23,7 @@ Create PowerPoint decks that match the user's personal style rather than generic
 2. Read `references/outline-planning.md`, then transform the input into a deck blueprint with a narrative arc, section structure, and one planned message per slide. Preserve facts from the input and label any assumptions rather than inventing evidence.
 3. Present the full blueprint to the user and wait for explicit confirmation or requested edits. Do not create the PPT before the user confirms the blueprint, unless the user explicitly asks to skip confirmation and proceed directly to a draft deck.
 4. Incorporate the user's blueprint edits and restate the revised plan when the edits materially change the narrative, section order, page count, evidence, or slide-family choices.
-5. Read `references/style-guide.md` before making design decisions.
+5. Read `references/style-guide.md` and `references/reference-deck-contract.md` before making design decisions. When a user names a `demo.pptx` or other reference deck, treat the named deck as the visual source of truth for any explicitly requested page or element; do not approximate it from memory, screenshots, or the color palette.
 6. Read `references/writing-rules.md` before drafting slide titles, subtitles, bullets, and speaker-facing phrasing.
 7. Read `references/slide-patterns.md` when choosing layouts or building a deck from an outline.
 8. Read `references/executive-summary-family.md` when building executive summaries, report openings, management updates, project overviews, decision requests, or operating review summaries.
@@ -37,10 +37,10 @@ Create PowerPoint decks that match the user's personal style rather than generic
 16. Read `references/data-chart-family.md` when building KPI summaries, trend charts, target progress, ranking comparisons, composition charts, funnel conversion, operational dashboards, or metric-driven slides.
 17. Read `references/icon-library.md` when choosing icons, sourcing new icon assets, or deciding whether to use image generation for visual assets.
 18. Review `work/example-analysis.json` if it exists and the task depends on matching the user's example decks.
-19. Use `assets/template.pptx` as the starting deck when it exists. It is an editable 49-page template catalog, not a prescribed final-deck sequence: retain the fixed cover and closing, select only pages that fit the outline, then remove unused catalog pages before delivery.
+19. Use `assets/template.pptx` as the starting deck when it exists. It is an editable 49-page template catalog, not a prescribed final-deck sequence: retain the fixed cover and closing, select only pages that fit the outline, then remove unused catalog pages before delivery. When the user supplies or names a specific demo deck, copy its requested cover and closing slides directly before editing content; preserve their page chrome, logo, geometry, and hierarchy.
 20. Prefer conclusion-first titles, sparse body text, clear visual hierarchy, and one main message per slide.
-21. Read `references/qa-checklist.md` and apply its layout, content, and evidence checks before delivery.
-22. Render every finished slide and inspect it at full size. Do not rely only on a montage, because clipped text and off-canvas shapes can be hidden there.
+21. Read `references/qa-checklist.md` and apply its layout, content, and evidence checks before delivery. Treat cover, closing, flow, state-transition, swimlane, sequence, and architecture pages as high-risk pages requiring an individual visual sign-off.
+22. Render every finished slide and inspect it at full size. Do not rely only on a montage, because clipped text, off-canvas shapes, connector collisions, and unintended title wrapping can be hidden there.
 23. If the output does not match the user's style, update the relevant reference file so the skill improves for future decks.
 
 ## Personalization Inputs
@@ -63,6 +63,7 @@ When the user provides examples or preferences, extract reusable rules into thes
 - Put input-normalization, scenario-based narrative arcs, blueprint fields, and evidence/assumption boundaries in `references/outline-planning.md`.
 - Put required pre-delivery layout, rendering, content, and evidence checks in `references/qa-checklist.md`.
 - Put page-by-page template selection decisions in `references/template-selection.md`.
+- Put reference-deck reuse, cover/closing fidelity, and title-fitting rules in `references/reference-deck-contract.md`.
 - Put reusable source assets, templates, fonts, logos, icons, and example decks in `assets/`.
 
 ## Output Standards
@@ -93,6 +94,7 @@ When the user provides examples or preferences, extract reusable rules into thes
 - `references/outline-planning.md`: rules for converting any user input into a presentation blueprint.
 - `references/qa-checklist.md`: mandatory pre-delivery visual, layout, content, and evidence checks.
 - `references/template-selection.md`: page-by-page choices for the user's personal master template.
+- `references/reference-deck-contract.md`: rules for honoring user-named example decks and fixed cover/closing pages.
 - `assets/template.pptx`: editable 49-page personal template catalog; preferred starting deck for new PPTs.
 - `assets/icons/`: curated personal icon library, organized by semantic category.
 - `assets/images/`: generated or sourced PPT visual assets such as hero images, scenario images, mockups, and transparent cutouts.

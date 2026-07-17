@@ -18,6 +18,22 @@ Run this checklist after the PPT is generated and before it is delivered.
 - In tables, shorten language and split reference tables across pages before shrinking body text below the deck's readable baseline.
 - Keep footer notes and source statements visibly separate from body content.
 
+## Reference Deck Fidelity
+
+- When the user names a demo or reference deck, record the source deck and slide numbers used for every copied fixed page.
+- Compare the rendered cover and closing slides against the selected source slides at full size. Confirm that the background split, logo, placement, and visual hierarchy were preserved.
+- Confirm the cover title is a single line unless the source or the user explicitly calls for a multi-line title. Reject manual line breaks and automatic wrapping introduced only to make a title fit.
+- Confirm a requested closing slide was copied from the source rather than replaced by a newly designed summary or thank-you page.
+
+## Diagram Integrity
+
+- Individually inspect every flow, state-transition, swimlane, sequence, and architecture slide at full size.
+- Confirm that no connector crosses or touches a node, label, legend, stage header, or explanatory text.
+- Confirm ordinary process and state connectors are horizontal or vertical, with no unexplained diagonal lines.
+- Confirm a state diagram has a visually dominant main chain, clearly separated confirmation/return paths, and an exception branch placed in a dedicated clear area.
+- Confirm connector colors are meaningfully distinct and explained by a compact legend when multiple path types appear.
+- Confirm swimlane role or phase labels use a dedicated narrow outer lane rather than occupying the workflow space.
+
 ## Content And Evidence
 
 - Confirm every slide advances the approved blueprint and has one primary learning, decision, or explanation job.
@@ -29,5 +45,5 @@ Run this checklist after the PPT is generated and before it is delivered.
 
 - Reopen or re-import the exported PPTX and verify the expected slide count.
 - Run available geometry or overflow checks. If a checker fails because of tooling, inspect every rendered slide individually and document the fallback.
-- Verify that the fixed cover and closing page remain present when the personal template is used.
+- Verify that the fixed cover and closing page remain present when the personal template is used, and that any user-named source slides were used exactly where requested.
 - Confirm the user-requested file name and destination before delivery.
